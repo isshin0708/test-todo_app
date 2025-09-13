@@ -1,0 +1,163 @@
+/* ================= 全体コンテナ ================= */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    background: #fff0f5;
+    padding: 50px 20px;
+    font-family: "Comic Sans MS", sans-serif;
+  }
+  
+  /* ================= タイトル ================= */
+  .title {
+    font-size: 2.5rem;
+    color: #ff1493;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  /* ================= 入力フォーム ================= */
+  .input-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  input[type="text"] {
+    width: 250px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #ffb6c1;
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: border 0.2s ease;
+  }
+  
+  input[type="text"]:focus {
+    border-color: #ff69b4;
+    outline: none;
+  }
+  
+  button {
+    border: none;
+    background: #ff69b4;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    background: #ff1493;
+    transform: scale(1.1);
+  }
+  
+  /* ================= Todoリスト ================= */
+  .todo-list {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  /* ================= Todoアイテム ================= */
+  .todo-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-radius: 12px;
+    background: #ffe4e1;
+    cursor: pointer;
+    flex-direction: column;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.3s ease;
+  }
+  
+  .todo-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+  }
+  
+  .todo-item.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+  
+  /* ================= Todoの主要部分 ================= */
+  .todo-main {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  
+  .todo-left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .todo-left span {
+    margin-left: 10px;
+  }
+  
+  /* ================= チェックボックス ================= */
+  input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #ff69b4;
+    cursor: pointer;
+  }
+  
+  /* ================= 削除ボタン ================= */
+  .todo-item button {
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    margin-top: 6px;
+  }
+  
+  .todo-item button:hover {
+    background-color: #ff1493;
+    transform: scale(1.1);
+  }
+  
+  /* ================= タグ ================= */
+  .tags {
+    display: flex;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  
+  .tag {
+    background-color: #3498db;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    transition: background 0.2s ease;
+  }
+  
+  .tag:hover {
+    background-color: #2980b9;
+  }
+  
+  /* ================= 期限表示 ================= */
+  .overdue {
+    color: red;
+    font-weight: bold;
+  }
+  
+  .due-soon {
+    color: orange;
+    font-weight: bold;
+  }
+  
